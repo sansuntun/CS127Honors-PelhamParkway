@@ -4,3 +4,4 @@
 
 ## Neighborhood Spotlight 
 
+![Spotlight Map](assets/images/your-image.png)
