@@ -4,4 +4,5 @@
 
 ## Neighborhood Spotlight 
 
-![Spotlight Map](assets/images/your-image.png)
+![Spotlight Map](assets/images/PelhamParkwaySpotlight.png)
+
