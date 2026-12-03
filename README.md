@@ -41,7 +41,7 @@ Through plotting the kfr_pooled_pooled values for Pelham Parkway in a boxplot, w
 
 ## Mobility score comparison by tract across Pelham Parkway 
 
-![Spotlight Map](Mobility_Box_PP.png)
+![Spotlight Map](Outcomes_Bar_PP.png)
 
 In this bar chart, I was able to look at the economic mobility of each of the individual tracts in the neighborhood with more specificity. This revealed that tract 24000 was the tract with the minimum mobility value and tract 23200 was the tract with the highest mobility value. Revealing the individual tracts with the lowest and highest mobility, respectively, will allow us to explore the characteristics of those individual tracts and interrogate what disposes a particular tract in a neighborhood to skew lower with regard to economic mobility.
 
