@@ -21,6 +21,28 @@ and 1% other
 
 ### Included Neighborhood Tracts in the Analysis: 22401,23200, 23600, 24000, 22403, 22404, 22800, 23000, 23800
 
+## How Pelham Parkway compares to NYC 
 
+![Spotlight Map](PP_NYC_Distribution.png)
+
+In order to get a picture of how Pelham Parkway compares to the rest of New York City with regard to economic mobility, I overlaid the mean kfr_pooled_pooled variable for Pelham Parkway over the distribution of kfr_pooled_pooled values for all of New York City. As seen in the placement of the mean line around the center of the distribution, Pelham Parkway's economic mobility can be seen as average compared to the rest of the city.
+
+## How Pelham Parkway compares to the rest of the Bronx 
+
+![Spotlight Map](PP_NYC_Distribution.png)
+
+In order to get a picture of how Pelham Parkway compares to the rest of New York City with regard to economic mobility, I overlaid the mean kfr_pooled_pooled variable for Pelham Parkway over the distribution of kfr_pooled_pooled values for all of New York City. As seen in the placement of the mean line around the center of the distribution, Pelham Parkway's economic mobility can be seen as average compared to the rest of the city.
+
+## Mobility score distribution for Pelham Parkway 
+
+![Spotlight Map](Mobility_Box_PP.png)
+
+Through plotting the kfr_pooled_pooled values for Pelham Parkway in a boxplot, we are able to observe that there are two tracts that are considered outliers with regard to mobility, one at the minimum of the range and one at the maximum. Aside from these two outliers, the boxplot is relatively symmetrical about the median, indicating that the rest of the tracts fall within a normal distribution without a particular skew in a given direction, meaning that these tracts have a relatively equal distribution with regard to mobility.
+
+## Mobility score comparison by tract across Pelham Parkway 
+
+![Spotlight Map](Mobility_Box_PP.png)
+
+In this bar chart, I was able to look at the economic mobility of each of the individual tracts in the neighborhood with more specificity. This revealed that tract 24000 was the tract with the minimum mobility value and tract 23200 was the tract with the highest mobility value. Revealing the individual tracts with the lowest and highest mobility, respectively, will allow us to explore the characteristics of those individual tracts and interrogate what disposes a particular tract in a neighborhood to skew lower with regard to economic mobility.
 
 
